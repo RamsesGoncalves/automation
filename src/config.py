@@ -1,7 +1,6 @@
-from nt import scandir
 import os
 from dataclasses import dataclass
-from turtle import Screen
+from pathlib import Path
 from dotenv import load_dotenv
 
 
@@ -32,7 +31,7 @@ class Settings:
     open_new_tab: bool = os.getenv("OPEN_NEW_TAB", "false").lower() == "true"
 
     # CSV
-    csv_path: str = os.getenv("CSV_PATH", "src/plan/teste.csv")
+    csv_path: str = os.getenv("CSV_PATH", str(Path(__file__).resolve().parent / "plan" / "teste.csv"))
 
     # Valores por tela (fallbacks opcionais)
     input_one_value: str = os.getenv("INPUT_ONE_VALUE", "")

@@ -1,0 +1,3 @@
+Repositório Atual,Ferramenta,Status,Projeto Atual,Centro de custo,Possui Esteira,Ação,Arquitetura,Ambiente,Exposição,Gateway,Novo nome
+repo-demo-a,Git,Exemplo,PROJ-DEMO,DEMO,Não,EXEMPLO,API,Teste,Interno,Gateway Demo,repo-demo-a-novo
+repo-demo-b,Git,Exemplo,PROJ-DEMO,DEMO,Sim,EXEMPLO,API,Teste,Interno,Gateway Demo,repo-demo-b-novo
